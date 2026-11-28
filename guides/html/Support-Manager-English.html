@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <title>User guide</title>
+  <style>
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #122033; font-family: "Segoe UI", Tahoma, sans-serif; font-size: 11pt; line-height: 1.55; }
+  html[dir="rtl"] body { line-height: 1.85; }
+  img.logo { height: 52px; width: auto; }
+  .cover { border-bottom: 3px solid #0f766e; padding-bottom: 14px; margin-bottom: 18px; }
+  .kicker { margin: 10px 0 0; color: #0f766e; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 10pt; }
+  h1 { margin: 4px 0 0; font-size: 22pt; line-height: 1.25; }
+  .role { margin: 6px 0 0; font-size: 14pt; font-weight: 650; }
+  .meta { margin: 6px 0 0; color: #526277; font-size: 10pt; }
+  h2 { margin: 18px 0 6px; font-size: 14pt; color: #0e1c2f; break-after: avoid; }
+  h3 { margin: 12px 0 4px; font-size: 12pt; break-after: avoid; }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 0 0 10px; padding-inline-start: 20px; }
+  li { margin: 0 0 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 10pt; break-inside: avoid; }
+  th, td { border: 1px solid #d5deea; padding: 6px 8px; text-align: start; vertical-align: top; }
+  th { background: #eef6f5; }
+  .note, .warn { border-radius: 8px; padding: 8px 12px; margin: 8px 0 12px; break-inside: avoid; }
+  .note { background: #f3f8f7; border: 1px solid #c9e4df; }
+  .warn { background: #fff7ed; border: 1px solid #fed7aa; }
+  .foot { margin-top: 18px; color: #64748b; font-size: 9pt; }
+</style>
+</head>
+<body>
+  <header class="cover">
+    <img class="logo" src="file:///D:/cursor/Help%20Desk/logo.png" alt="Bee Informatic Technology" />
+    <p class="kicker">HIS Support</p>
+    <h1>User guide</h1>
+    <p class="role">Support Manager</p>
+    <p class="meta">Bee Informatic Technology · October 2026</p>
+  </header>
+  
+    <h2>Sign in and find your way</h2>
+    <ol>
+      <li>Open the HIS Support portal in your browser. On this computer the local address is <strong>http://localhost:5173</strong>.</li>
+      <li>Enter your work email and password, then choose <strong>Sign in</strong>.</li>
+      <li>Use the panel icon at the left of the search bar to show or hide the menu (Dashboard, tickets, and the rest of your list).</li>
+      <li>Use <strong>عربي</strong> or <strong>EN</strong> to switch language. Arabic uses a right-to-left layout.</li>
+      <li>The bell opens notifications. Search finds tickets by reference, subject, organization, requester, or agent.</li>
+      <li>Open <strong>My profile</strong> to change your name, phone, language, or password. A password needs at least 10 characters, with an uppercase letter, a lowercase letter, and a digit.</li>
+    </ol>
+    <div class="warn"><strong>Patient privacy.</strong> Do not type or attach patient-identifiable information, passwords, or access tokens. Use redacted screenshots and sanitized logs. Allowed files are images, PDF, text, and zip, up to 10 MB each.</div>
+<h2>What this role adds</h2>
+      <p>You see every ticket the company supports. You can work a ticket even when it is assigned to an agent. You assign and reassign work, manage the knowledge base, service levels, and teams, and you read reports and the audit log.</p>
+<h2>Your menu</h2>
+      <ul>
+        <li><strong>Dashboard</strong> includes workload by agent. Use it to see who is carrying open tickets.</li>
+        <li><strong>Ticket queue</strong>, <strong>My assigned tickets</strong>, and <strong>All tickets</strong>. Filter by organization, agent, priority, status, type, module, and SLA.</li>
+        <li><strong>Organizations</strong> and <strong>Support team</strong>.</li>
+        <li><strong>SLA monitoring</strong> to edit targets and business hours, and to list overdue and paused tickets.</li>
+        <li><strong>Reports</strong> across organizations, with CSV export.</li>
+        <li><strong>Knowledge base</strong> to write and publish articles.</li>
+        <li><strong>Audit logs</strong> for assignments, status, priority, and administration. Message text is not stored in the audit log.</li>
+      </ul>
+<h2>Balance the queue</h2>
+      <ol>
+        <li>Open a ticket that needs an owner.</li>
+        <li>Choose an active support agent or manager in <strong>Assign</strong>, then confirm. New tickets become Open.</li>
+        <li>Reassign the same way when the load should move. The previous owner and the hospital are notified.</li>
+        <li>Use the workload table on the dashboard before you move several tickets.</li>
+      </ol>
+      <h2>Decisions only a manager takes</h2>
+      <ul>
+        <li>Close a ticket that is not yet resolved. The portal asks for a reason.</li>
+        <li>Reopen outside the hospital's reopen window.</li>
+        <li>Save SLA minutes and the Sunday–Thursday business calendar. Critical targets use clock time. The others use business hours.</li>
+        <li>Create or update a support team.</li>
+        <li>Draft, publish, or archive a knowledge article in English or Arabic, tied to an HIS module.</li>
+      </ul>
+      <h2>Reports worth checking</h2>
+      <p>Average first response, average resolution, SLA compliance, and reopen rate. Break the same range down by organization, module, priority, status, and agent. Export CSV for the same dates.</p>
+      
+  <p>Two clocks are shown on each ticket: <strong>Response SLA</strong> (time until the first public reply from the company) and <strong>Resolution SLA</strong> (time until the ticket is resolved). An internal note does not count as a response. Waiting for the hospital pauses both clocks. Badges say On track, Due soon, Overdue, Paused, or Met.</p>
+  <p>Demonstration targets, which an administrator can change: Critical 15 minutes to respond and 4 hours to resolve, counted on the clock. High 1 hour / 8 hours, Medium 4 hours / 24 hours, and Low 8 hours / 40 hours, counted in business hours. The default calendar is Asia/Riyadh, Sunday to Thursday, 08:00–17:00. These are portal settings, not a contract.</p>
+      <h2>What this role cannot do</h2>
+      <ul>
+        <li>Change the permission matrix or global portal settings such as retention and the signing of new organizations. That is the system administrator.</li>
+        <li>Remove the separation between hospitals. A hospital user still cannot see another facility, and still cannot see internal notes.</li>
+      </ul>
+
+    <h2>Local practice account</h2>
+    <p>These accounts exist only when demonstration data is enabled. The shared password is <strong>HelpDesk!2026</strong>. Do not reuse it outside this local portal.</p><p>Example: <strong>manager@hissupport.local</strong> (Sara Al Qahtani).</p>
+  <p class="foot">User guide for the HIS Support portal. This guide contains no patient data.</p>
+</body>
+</html>

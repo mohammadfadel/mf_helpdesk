@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <title>User guide</title>
+  <style>
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #122033; font-family: "Segoe UI", Tahoma, sans-serif; font-size: 11pt; line-height: 1.55; }
+  html[dir="rtl"] body { line-height: 1.85; }
+  img.logo { height: 52px; width: auto; }
+  .cover { border-bottom: 3px solid #0f766e; padding-bottom: 14px; margin-bottom: 18px; }
+  .kicker { margin: 10px 0 0; color: #0f766e; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 10pt; }
+  h1 { margin: 4px 0 0; font-size: 22pt; line-height: 1.25; }
+  .role { margin: 6px 0 0; font-size: 14pt; font-weight: 650; }
+  .meta { margin: 6px 0 0; color: #526277; font-size: 10pt; }
+  h2 { margin: 18px 0 6px; font-size: 14pt; color: #0e1c2f; break-after: avoid; }
+  h3 { margin: 12px 0 4px; font-size: 12pt; break-after: avoid; }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 0 0 10px; padding-inline-start: 20px; }
+  li { margin: 0 0 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 10pt; break-inside: avoid; }
+  th, td { border: 1px solid #d5deea; padding: 6px 8px; text-align: start; vertical-align: top; }
+  th { background: #eef6f5; }
+  .note, .warn { border-radius: 8px; padding: 8px 12px; margin: 8px 0 12px; break-inside: avoid; }
+  .note { background: #f3f8f7; border: 1px solid #c9e4df; }
+  .warn { background: #fff7ed; border: 1px solid #fed7aa; }
+  .foot { margin-top: 18px; color: #64748b; font-size: 9pt; }
+</style>
+</head>
+<body>
+  <header class="cover">
+    <img class="logo" src="file:///D:/cursor/Help%20Desk/logo.png" alt="Bee Informatic Technology" />
+    <p class="kicker">HIS Support</p>
+    <h1>User guide</h1>
+    <p class="role">Hospital IT Administrator</p>
+    <p class="meta">Bee Informatic Technology · October 2026</p>
+  </header>
+  
+    <h2>Sign in and find your way</h2>
+    <ol>
+      <li>Open the HIS Support portal in your browser. On this computer the local address is <strong>http://localhost:5173</strong>.</li>
+      <li>Enter your work email and password, then choose <strong>Sign in</strong>.</li>
+      <li>Use the panel icon at the left of the search bar to show or hide the menu (Dashboard, tickets, and the rest of your list).</li>
+      <li>Use <strong>عربي</strong> or <strong>EN</strong> to switch language. Arabic uses a right-to-left layout.</li>
+      <li>The bell opens notifications. Search finds tickets by reference, subject, organization, requester, or agent.</li>
+      <li>Open <strong>My profile</strong> to change your name, phone, language, or password. A password needs at least 10 characters, with an uppercase letter, a lowercase letter, and a digit.</li>
+    </ol>
+    <div class="warn"><strong>Patient privacy.</strong> Do not type or attach patient-identifiable information, passwords, or access tokens. Use redacted screenshots and sanitized logs. Allowed files are images, PDF, text, and zip, up to 10 MB each.</div>
+<h2>What this role adds</h2>
+      <p>You can do everything a Hospital IT User can do, for the same organization only. In addition you see every ticket in the organization, you manage who can follow a ticket, you add hospital users, and you can open organization reports.</p>
+<h2>Your menu</h2>
+      <ul>
+        <li><strong>Dashboard</strong>, <strong>Create ticket</strong>, <strong>My tickets</strong>, and <strong>Organization tickets</strong>.</li>
+        <li><strong>Reports</strong> for your organization: average first response, average resolution, SLA compliance, reopen rate, and breakdowns by module and status. Export CSV for a date range.</li>
+        <li><strong>Organizations</strong> shows your facility, its HIS environments, and its users.</li>
+        <li><strong>Notifications</strong>, <strong>Knowledge base</strong>, and <strong>My profile</strong>.</li>
+      </ul>
+<h2>Work the tickets</h2>
+      <ol>
+        <li>Use Organization tickets to see every request from your facility, not only the ones you opened.</li>
+        <li>Create and reply the same way as a hospital user.</li>
+        <li>On a ticket, choose <strong>Who can follow this ticket</strong> when visibility is limited to the requester and selected people. Followers from your organization can then read that ticket.</li>
+        <li>Rate, close, or reopen a resolved ticket for your organization, including one opened by a colleague.</li>
+      </ol>
+      
+  <h3>What you enter</h3>
+  <p>Your name and organization are taken from your account. You do not type them.</p>
+  <ul>
+    <li>Subject, type, HIS module, description, and business impact.</li>
+    <li>Affected users and departments.</li>
+    <li>Environment: Production, Testing, or Development. The HIS version is suggested from your organization's environment.</li>
+    <li>Steps to reproduce, expected result, actual result, and any error message.</li>
+    <li>Screenshots or documents. Related knowledge articles appear while you type the subject.</li>
+  </ul>
+  <p>Types: Incident / Problem, Service request, Change request, Access or permission request, Integration issue, Data or reporting issue.</p>
+      <h2>Statuses</h2>
+      
+  <table>
+    <tr><th>Status</th><th>Meaning</th></tr>
+    <tr><td>New</td><td>Submitted and not yet accepted.</td></tr>
+    <tr><td>Open</td><td>Accepted by support.</td></tr>
+    <tr><td>In progress</td><td>Support is working on it.</td></tr>
+    <tr><td>Waiting for customer</td><td>Support needs more information from the hospital. The response clock pauses.</td></tr>
+    <tr><td>Escalated</td><td>Raised for urgent attention.</td></tr>
+    <tr><td>Resolved</td><td>Support recorded a resolution. The hospital can confirm, rate, or reopen.</td></tr>
+    <tr><td>Closed</td><td>Finished. Reopen is still possible inside the configured window.</td></tr>
+    <tr><td>Reopened</td><td>Returned to support after resolution or closure.</td></tr>
+  </table>
+<h2>Add a user in your organization</h2>
+      <ol>
+        <li>Open <strong>Organizations</strong> and select your facility.</li>
+        <li>Enter the person's name, work email, and a temporary password that meets the password rule.</li>
+        <li>Choose Hospital user or Hospital administrator. You cannot create company support accounts, and you cannot add a person to another hospital.</li>
+        <li>Ask the person to sign in and change the temporary password from My profile.</li>
+      </ol>
+      <p>The same page lists HIS environments and versions. Ticket visibility is either all members, or the requester plus selected followers.</p>
+      <h2>Reports</h2>
+      <p>Set From and To, then review the figures. They are calculated from tickets in that range. Choose <strong>Export CSV</strong> when you need a spreadsheet. The export stays inside your organization.</p>
+      <h2>What this role cannot do</h2>
+      <ul>
+        <li>See another organization's data, including by changing an id in the address.</li>
+        <li>Read internal notes or operate the company queue.</li>
+        <li>Change SLA policies, publish knowledge articles, or edit system permissions.</li>
+      </ul>
+
+    <h2>Local practice account</h2>
+    <p>These accounts exist only when demonstration data is enabled. The shared password is <strong>HelpDesk!2026</strong>. Do not reuse it outside this local portal.</p><p>Example: <strong>it.admin@cityhospital.local</strong> for City General Hospital.</p>
+  <p class="foot">User guide for the HIS Support portal. This guide contains no patient data.</p>
+</body>
+</html>
